@@ -13,3 +13,7 @@ or `[prelim]` next to a theorem.
 
 **It is a text scan. It compiles nothing and proves nothing.** A clean scan
 means only that the obvious holes are absent; run `lean` for the real check.
+
+## License
+
+MIT, see `LICENSE`.
